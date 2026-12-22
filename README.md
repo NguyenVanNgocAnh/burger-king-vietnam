@@ -197,3 +197,12 @@ Tệp `vercel.json` đã cấu hình rewrite toàn bộ route sang `index.html`,
 - File `.env` và `.env.local` được bỏ qua bởi `.gitignore`.
 - Không commit API key bí mật nếu hệ thống sử dụng key riêng tư ngoài cấu hình Web Firebase.
 - Hình ảnh dữ liệu mẫu sử dụng đường dẫn Unsplash; tài nguyên ngoài có thể phụ thuộc kết nối internet.
+
+## Kiểm thử ứng dụng Burger King Shipper
+
+1. Khách hàng đặt món trên website.
+2. Admin xác nhận và phân công tài xế.
+3. Shipper đăng nhập và nhận đơn hàng.
+4. Shipper bắt đầu giao hàng.
+5. Xác nhận thu tiền COD và hoàn thành đơn.
+6. Kiểm tra trạng thái đơn hàng trên website khách hàng.
