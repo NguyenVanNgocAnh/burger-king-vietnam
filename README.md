@@ -197,8 +197,3 @@ Tệp `vercel.json` đã cấu hình rewrite toàn bộ route sang `index.html`,
 - File `.env` và `.env.local` được bỏ qua bởi `.gitignore`.
 - Không commit API key bí mật nếu hệ thống sử dụng key riêng tư ngoài cấu hình Web Firebase.
 - Hình ảnh dữ liệu mẫu sử dụng đường dẫn Unsplash; tài nguyên ngoài có thể phụ thuộc kết nối internet.
-
-
-
-
-helloooooooo
